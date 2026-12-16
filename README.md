@@ -1,6 +1,6 @@
 # Jesella Fermo — Portfolio
 
-A portfolio site for Jesella Fermo, built with React + TypeScript + Vite and Tailwind CSS v4, styled with a Linear/modern design system (layered ambient lighting, mouse-tracking spotlights, gradient typography, expo-out micro-interactions).
+A portfolio site for myself, built with React + TypeScript + Vite and Tailwind CSS v4, styled with a Linear/modern design system (layered ambient lighting, mouse-tracking spotlights, gradient typography, expo-out micro-interactions).
 
 ## Getting started
 
