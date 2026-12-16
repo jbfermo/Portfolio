@@ -23,7 +23,7 @@ export function Reveal({ children, className = '', delay = 0, as = 'div' }: Reve
       ref={ref}
       style={style}
       className={[
-        'transition-all duration-700',
+        'reveal transition-all duration-700',
         reduced || inView
           ? 'translate-y-0 opacity-100'
           : 'translate-y-6 opacity-0',

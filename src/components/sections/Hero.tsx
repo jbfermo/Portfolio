@@ -6,6 +6,10 @@ import { Button } from '../ui/Button'
 import { ArrowRight, Download, Sparkle } from '../ui/icons'
 import { Reveal } from '../ui/Reveal'
 
+function downloadPortfolioPdf() {
+  window.print()
+}
+
 function CodeWindow() {
   return (
     <div className="card-base edge-highlight overflow-hidden rounded-2xl">
@@ -78,9 +82,9 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative mx-auto flex min-h-[100svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-32 sm:px-8"
+      className="relative mx-auto flex min-h-[100svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-32 sm:px-8 print:min-h-0 print:py-8"
     >
-      <div ref={contentRef} className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
+      <div ref={contentRef} className="hero-content grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
         <div>
           <Reveal>
             <Badge>
@@ -104,7 +108,7 @@ export function Hero() {
           </Reveal>
 
           <Reveal delay={240}>
-            <div className="mt-10 flex flex-wrap items-center gap-3">
+            <div className="mt-10 flex flex-wrap items-center gap-3 print:hidden">
               <Button href="#projects" variant="primary">
                 View Projects
                 <ArrowRight className="text-base transition-transform duration-300 group-hover:translate-x-0.5" />
@@ -112,6 +116,10 @@ export function Hero() {
               <Button href={profile.resumeUrl} download>
                 <Download className="text-base" />
                 Download Resume
+              </Button>
+              <Button onClick={downloadPortfolioPdf}>
+                <Download className="text-base" />
+                Download Portfolio (PDF)
               </Button>
             </div>
           </Reveal>
@@ -128,12 +136,12 @@ export function Hero() {
           </Reveal>
         </div>
 
-        <Reveal delay={200} className={reduced ? '' : 'hidden lg:block'}>
+        <Reveal delay={200} className={reduced ? 'print:hidden' : 'hidden lg:block print:hidden'}>
           <CodeWindow />
         </Reveal>
       </div>
 
-      <div className="mt-20 hidden justify-center md:flex" aria-hidden>
+      <div className="mt-20 hidden justify-center md:flex print:hidden" aria-hidden>
         <div className="flex h-9 w-6 items-start justify-center rounded-full border border-white/[0.12] p-1.5">
           <div className="h-2 w-1 rounded-full bg-[#5E6AD2] animate-pulse" />
         </div>

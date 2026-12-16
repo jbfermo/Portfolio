@@ -13,7 +13,7 @@ export function Footer() {
             <p className="text-sm font-semibold tracking-tight">{profile.name}</p>
             <p className="mt-1 text-sm text-muted">{profile.role}</p>
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 print:hidden">
             {profile.socials.map((social) => {
               const Icon = socialIcons[social.label as keyof typeof socialIcons]
               return (

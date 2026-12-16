@@ -80,9 +80,19 @@ export interface ExperienceItem {
 
 export const experience: ExperienceItem[] = [
   {
+    role: 'Research Assistant',
+    company: 'Systems Research Group, UPLB',
+    period: ' Feb 2026 – May 2026',
+    location: 'Los Baños',
+    highlights: [
+      'Streamlined research group data operations, cutting deliverable turnaround by an estimated 15%.',
+      'Implemented data organization practices for faster access to critical research data.',
+    ],
+  },
+  {
     role: 'IT Systems Management Intern',
     company: 'Bangko Sentral ng Pilipinas',
-    period: 'Jun 2025 – Aug 2025',
+    period: 'Jun 2025 – July 2025',
     location: 'Manila',
     highlights: [
       'Designed interactive UI/UX prototypes for the Currency Management System redesign.',
@@ -91,19 +101,9 @@ export const experience: ExperienceItem[] = [
     ],
   },
   {
-    role: 'Research Assistant',
-    company: 'Systems Research Group, UPLB',
-    period: 'Feb 2026 – Jun 2026',
-    location: 'Los Baños',
-    highlights: [
-      'Streamlined research group data operations, cutting deliverable turnaround by an estimated 15%.',
-      'Implemented data organization practices for faster access to critical research data.',
-    ],
-  },
-  {
     role: 'Work Intern',
     company: 'CBRE Global Workplace Solutions',
-    period: '2020',
+    period: 'Nov 2019',
     location: 'Makati',
     highlights: [
       'Led a three-person team automating department tasks, improving workflow efficiency.',
