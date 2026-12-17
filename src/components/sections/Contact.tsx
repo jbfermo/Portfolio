@@ -3,10 +3,13 @@ import { Button } from '../ui/Button'
 import { Reveal } from '../ui/Reveal'
 import { ArrowUpRight, Download, Mail, MapPin, Phone } from '../ui/icons'
 
+<<<<<<< HEAD
 function downloadPortfolioPdf() {
   window.print()
 }
 
+=======
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
 const contactItems = [
   { label: 'Email', value: profile.email, href: `mailto:${profile.email}`, Icon: Mail },
   { label: 'Phone', value: profile.phone, href: `tel:${profile.phone}`, Icon: Phone },
@@ -63,16 +66,23 @@ export function Contact() {
           })}
         </div>
 
+<<<<<<< HEAD
         <Reveal delay={120} className="mt-12 print:hidden">
+=======
+        <Reveal delay={120} className="mt-12">
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
           <div className="flex flex-wrap items-center gap-4">
             <Button href={profile.resumeUrl} variant="primary" download>
               <Download className="text-base" />
               Download Resume
             </Button>
+<<<<<<< HEAD
             <Button onClick={downloadPortfolioPdf}>
               <Download className="text-base" />
               Download Portfolio (PDF)
             </Button>
+=======
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
             {profile.socials.map((social) => (
               <Button key={social.label} href={social.href} target="_blank" rel="noreferrer">
                 {social.label}

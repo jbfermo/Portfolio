@@ -16,7 +16,11 @@ export function Navbar() {
 
   return (
     <header
+<<<<<<< HEAD
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 print:hidden ${
+=======
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
         scrolled
           ? 'border-b border-white/[0.06] bg-[#050506]/80 backdrop-blur-xl'
           : 'border-b border-transparent bg-transparent'

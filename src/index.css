@@ -209,6 +209,7 @@
     transition-duration: 0.01ms !important;
   }
 }
+<<<<<<< HEAD
 
 @page {
   margin: 12mm;
@@ -404,3 +405,5 @@
     widows: 3;
   }
 }
+=======
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b

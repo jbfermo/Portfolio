@@ -80,24 +80,24 @@ export interface ExperienceItem {
 
 export const experience: ExperienceItem[] = [
   {
-    role: 'Research Assistant',
-    company: 'Systems Research Group, UPLB',
-    period: ' Feb 2026 – May 2026',
-    location: 'Los Baños',
-    highlights: [
-      'Streamlined research group data operations, cutting deliverable turnaround by an estimated 15%.',
-      'Implemented data organization practices for faster access to critical research data.',
-    ],
-  },
-  {
     role: 'IT Systems Management Intern',
     company: 'Bangko Sentral ng Pilipinas',
-    period: 'Jun 2025 – July 2025',
+    period: 'Jun 2025 – Aug 2025',
     location: 'Manila',
     highlights: [
       'Designed interactive UI/UX prototypes for the Currency Management System redesign.',
       'Documented 35+ backend Java/Spring Boot APIs with GraphQL gateway integration.',
       'Mapped API data across Oracle and IBM DB2 schemas with DBeaver for seamless integration.',
+    ],
+  },
+  {
+    role: 'Research Assistant',
+    company: 'Systems Research Group, UPLB',
+    period: 'Feb 2026 – May 2026',
+    location: 'Los Baños',
+    highlights: [
+      'Streamlined research group data operations, cutting deliverable turnaround by an estimated 15%.',
+      'Implemented data organization practices for faster access to critical research data.',
     ],
   },
   {

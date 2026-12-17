@@ -6,10 +6,13 @@ import { Button } from '../ui/Button'
 import { ArrowRight, Download, Sparkle } from '../ui/icons'
 import { Reveal } from '../ui/Reveal'
 
+<<<<<<< HEAD
 function downloadPortfolioPdf() {
   window.print()
 }
 
+=======
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
 function CodeWindow() {
   return (
     <div className="card-base edge-highlight overflow-hidden rounded-2xl">
@@ -82,9 +85,15 @@ export function Hero() {
   return (
     <section
       id="top"
+<<<<<<< HEAD
       className="relative mx-auto flex min-h-[100svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-32 sm:px-8 print:min-h-0 print:py-8"
     >
       <div ref={contentRef} className="hero-content grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
+=======
+      className="relative mx-auto flex min-h-[100svh] max-w-6xl flex-col justify-center px-5 pb-24 pt-32 sm:px-8"
+    >
+      <div ref={contentRef} className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
         <div>
           <Reveal>
             <Badge>
@@ -108,7 +117,11 @@ export function Hero() {
           </Reveal>
 
           <Reveal delay={240}>
+<<<<<<< HEAD
             <div className="mt-10 flex flex-wrap items-center gap-3 print:hidden">
+=======
+            <div className="mt-10 flex flex-wrap items-center gap-3">
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
               <Button href="#projects" variant="primary">
                 View Projects
                 <ArrowRight className="text-base transition-transform duration-300 group-hover:translate-x-0.5" />
@@ -117,10 +130,13 @@ export function Hero() {
                 <Download className="text-base" />
                 Download Resume
               </Button>
+<<<<<<< HEAD
               <Button onClick={downloadPortfolioPdf}>
                 <Download className="text-base" />
                 Download Portfolio (PDF)
               </Button>
+=======
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
             </div>
           </Reveal>
 
@@ -136,12 +152,20 @@ export function Hero() {
           </Reveal>
         </div>
 
+<<<<<<< HEAD
         <Reveal delay={200} className={reduced ? 'print:hidden' : 'hidden lg:block print:hidden'}>
+=======
+        <Reveal delay={200} className={reduced ? '' : 'hidden lg:block'}>
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
           <CodeWindow />
         </Reveal>
       </div>
 
+<<<<<<< HEAD
       <div className="mt-20 hidden justify-center md:flex print:hidden" aria-hidden>
+=======
+      <div className="mt-20 hidden justify-center md:flex" aria-hidden>
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
         <div className="flex h-9 w-6 items-start justify-center rounded-full border border-white/[0.12] p-1.5">
           <div className="h-2 w-1 rounded-full bg-[#5E6AD2] animate-pulse" />
         </div>

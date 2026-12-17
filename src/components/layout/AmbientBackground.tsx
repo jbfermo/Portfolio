@@ -6,7 +6,11 @@ export function AmbientBackground() {
   const reduced = usePrefersReducedMotion()
 
   return (
+<<<<<<< HEAD
     <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-ambient print:hidden">
+=======
+    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-ambient">
+>>>>>>> c19c92a413e93f56770294cf00cf6be8c4c1923b
       {/* Grid overlay */}
       <div className="bg-grid absolute inset-0 opacity-[0.02]" />
 
